@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-color: hsl(225, 15%, 8%);
+  color: hsl(225, 15%, 95%);
+}
